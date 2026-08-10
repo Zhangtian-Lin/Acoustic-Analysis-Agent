@@ -1,0 +1,9 @@
+python-dotenv
+openai
+librosa
+numpy
+scipy
+
+#路径加r
+
+#虚拟环境运行：python tools/audio_features.py
